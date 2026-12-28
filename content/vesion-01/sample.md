@@ -1,4 +1,4 @@
-#Sample
+
 ---
 date: 2026-12-28
 title: "Dokumentasi Haskell – Paket 12"
@@ -6,7 +6,7 @@ group: "Paket 12"
 sorts: 1
 terms: programming
 owner: Ni Wayan Nayaka Sanjiwani Widiana
-description: Penjelasan bahasa pemrograman Haskell berdasarkan sepuluh referensi beserta lima contoh penerapannya.
+description: An explanation of the Haskell programming language based on ten references, including five examples of its application.
 ---
 
 # Dokumentasi Haskell – Paket 12

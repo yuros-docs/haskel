@@ -1,15 +1,14 @@
 ---
 date: 2026-12-28T09:00:00+07:00
-title: Typeclassopedia
-group: 3D  
+title: "Typeclassopedia"
+group: "3D"  
 sorts: 59  
 terms: "programing"
 owner: Syah Bandan Nuzi
-description: Description of the Haskell programming language, Typeclassopedia
+description: "Description of the Haskell programming language, Typeclassopedia"
 ---
 
 ## General  
-## 8. __Typeclassopedia__
 
 __Abstrak__  
 Pustaka standar Haskell memiliki sejumlah kelas tipe dengan landasan aljabar atau teori kategori. Menjadi seorang peretas Haskell yang mahir membutuhkan keakraban yang mendalam dengan semuanya, namun memperoleh keakraban ini seringkali melibatkan penelusuran setumpuk tutorial, posting blog, arsip milis, dan log IRC.  

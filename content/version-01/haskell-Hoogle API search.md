@@ -36,18 +36,27 @@ Saya sangat tertarik dengan umpan balik apa pun yang Anda berikan. Silakan kirim
 1. Cari fungsi fold dengan akumulator ketat  
 ```
 foldl' (b -> a -> b) -> b -> t a -> b
++base foldl'
 ```
-2. Cari berdasarkan tanda tangan tipe umum
+2. Cari berdasarkan tanda tangan tipe umum dan batasan typeclass
 ```
-`(a -> b) -> [a] -> [b]`
+(a -> b) -> [a] -> [b]
+Ord a => [a] -> [a]
+```
+3. Cari berdasarkan modul spesifik dan filter paket
+```
+Data.Set.insert
++bytestring concat
 ```
 4. Cari combinator traverse untuk struktur Maybe
 ```
 Traversable t => (a -> Maybe b) -> t a -> Maybe (t b)
++base traverse
 ```
 5. Cari operasi bifunctor pada pasangan nilai
 ```
 Bifunctor p => (a -> b) -> (c -> d) -> p a c -> p b d
++base bimap
 ```
 
 ---

@@ -353,6 +353,16 @@ cabal register
 Tidak ada
 
 ---
+## Technical Summary  
+- Efek samping cabal install: Pada alur lama, cabal install polos bisa mengulang configure tanpa opsi dan menghapus flag non-bawaan (--prefix, --flags).
+- Tata letak repo: Repo lokal memakai 00-index.tar (tanpa kompresi) dan local-repo; repo jarak jauh memakai 00-index.tar.gz dan remote-repo.
+
+---
+## Spesifications
+- Nilai optimization di teks: False, false (warning), 0, True, true (warning), 1, 2.
+- Konfigurasi: ~/.cabal/config (library-profiling, documentation, optimization, constraint, local-repo, remote-repo, blok haddock).
+
+---
 ## Compability  
 
 | Alat / Komponen | Cocok? | Keterangan singkat |

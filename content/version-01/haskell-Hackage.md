@@ -66,24 +66,30 @@ Kode program Hackage saat ini dipelopori oleh Well-Typed . Situs web ini dikelol
 ## Example  
 1. Membuat tarball rilis standar dengan cabal sdist
 ```
+cabal check
 cabal sdist
 ```
 2. Mengunggah paket kandidat untuk uji coba sebelum rilis utama
 ```
+cabal v2-haddock --haddock-for-hackage
 cabal upload --candidate dist-newstyle/sdist/nama-paket-1.0.0.0.tar.gz
 ```
 3. Mempublikasikan paket final ke indeks utama Hackage
 ```
+cabal update
 cabal upload dist-newstyle/sdist/nama-paket-1.0.0.0.tar.gz
 ```
 4. Menentukan pengecualian kurasi di berkas .cabal (x-curation)
 ```
-x-curation: uncurated
+cabal-version:      3.0
+x-curation:         uncurated
 ```
 5. Mengambil metadata paket dalam format JSON dari API Hackage
 ```
-curl -H "Accept: application/json" https://hackage.haskell.org/package/text
+curl -s -H "Accept: application/json" https://hackage.haskell.org/package/text \
+  | head -c 200
 ```
+
 ---
 ## Security and Privacy  
 

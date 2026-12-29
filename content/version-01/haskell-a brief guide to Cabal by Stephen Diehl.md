@@ -18949,6 +18949,18 @@ tests:
 Tidak ada
 
 ---
+## Technical Summary  
+- Manajemen paket: Cabal (new-build sejak 3.0) memakai store ter-hash di ~/.cabal/store, sedangkan Stack memakai snapshot/resolver Stackage dan extra-deps.
+- Meta-konfigurasi & versi: Hpack menghasilkan .cabal dari package.yaml; PVP mengatur batas versi (>= dan < mayor berikutnya) serta cabal-bounds.
+- Perubahan base: Kompatibilitas lintas versi dipengaruhi AMP, MFP, dan SMP; Prelude aktif otomatis kecuali NoImplicitPrelude.
+
+---
+## Spesifications  
+- Arsitektur GHC: Linux (x86, x86_64, PowerPC), NetBSD (x86, PowerPC), OpenBSD x86, FreeBSD x86, macOS X Intel/PowerPC, Windows x86_64.
+- Dependensi sistem Linux GHC: build-essential, libgmp-dev, libffi-dev, libncurses-dev, libtinfo5.
+- Berkas konfigurasi: *.cabal, cabal.project, cabal.config, stack.yaml, package.yaml, .hlint.yaml, .ghci.
+
+---
 ## Compability
 
 | Alat / Komponen | Cocok? | Keterangan singkat |
@@ -18963,14 +18975,6 @@ Tidak ada
 - Haskell.org. (n.d.). Documentation. https://www.haskell.org/documentation/  
 
   
-
-
-
-
-
-
-
-
 
 
 

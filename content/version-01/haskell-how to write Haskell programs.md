@@ -1,19 +1,17 @@
 --- 
-Date: 2026-12-25T09:00:00+07:00  
-Title: Cara menulis program Haskell  
-Group: 3D  
-Sorts: 52  
-Terms: programing  
-Owner: Syah Bandan Nuzi    
-Description: Discussing the Haskell programming language, how to write Haskell programs  
+date: 2026-12-25T09:00:00+07:00  
+title: "how to write Haskell programs"   
+group: "3D"  
+sorts: 52  
+terms: "programing"  
+owner: Syah Bandan Nuzi    
+description: "Discussing the Haskell programming language, how to write Haskell programs"  
 ---
 
 ## General  
----
+__how to write Haskell programs__  
+__Halaman__
 
-## 1. Cara menulis program Haskell
----
-### __Halaman__  
 __Alat yang direkomendasikan__  
 Hampir semua proyek Haskell baru menggunakan alat-alat berikut. Masing-masing alat memiliki kegunaan tersendiri, tetapi menggunakan seperangkat alat umum juga membantu semua orang dengan meningkatkan produktivitas, dan Anda lebih mungkin mendapatkan patch.  
 
@@ -117,7 +115,8 @@ import: https://www.stackage.org/lts-24.56/cabal.config
 ```
 3. Membuat dan membuka dokumentasi Haddock
 ```
-cabal haddock --haddock-hyperlink-source --open
+cabal haddock --haddock-hyperlink-source
+cabal haddock --open
 ```
 4. Menggabungkan saran Struktur direktori (src/, test/) dan Pengujian (Tasty, HSpec/QuickCheck, doctest):
 ```

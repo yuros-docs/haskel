@@ -1,0 +1,20 @@
+---
+date: 2026-12-29 09:00:00 +0700
+title: Berpikir Fungsional dengan Haskell
+group:
+sorts: 3
+terms: programing
+owner: Ni Wayan Nayaka Sanjiwani
+description: Pengenalan buku Thinking Functionally with Haskell karya Richard Bird
+---
+
+## General
+
+Judul asli: *Thinking Functionally with Haskell*
+
+Buku karya Richard Bird ini, terbitan Cambridge University Press, mengajarkan cara berpikir secara fungsional dengan menggunakan Haskell.
+
+Penekanannya ada pada penalaran matematis tentang program, misalnya membuktikan sifat sebuah fungsi dan menurunkan program yang lebih efisien dari program yang sederhana.
+
+Konsep-konsep tersebut diterapkan melalui contoh dan latihan, sehingga pembaca tidak hanya mempelajari sintaks, tetapi juga cara merancang program.
+

@@ -385,6 +385,16 @@ cabal install --global --root-cmd=sudo
 tidak ada
 
 ---
+## Technical Summary  
+- Penghapusan aman: Jalankan ghc-pkg unregister dulu sebelum menghapus file; hindari upgrade paket inti GHC secara terpisah.
+- ABI hash: ID paket memuat hash dari *.hi modul yang diekspos; inlining lintas modul/paket (saat -O/-O2) serta perubahan flag optimasi bisa mengubah hash meski versi paket sama.
+
+---
+## Spesifications  
+- Database paket: Format file teks (contoh awal []) atau direktori dengan package.cache (recache).
+- Prefix contoh: User $HOME/.cabal, global distro /usr, global lain /usr/local.
+
+---
 ## Compability
 
 | Alat / Komponen | Cocok? | Keterangan singkat |

@@ -1,15 +1,15 @@
 ---
 date: 2026-12-26T09:00:00+07:00  
-title: Penyimpanan dan Identifikasi Paket yang dicabalisasi  
-group: 3D   
+title: "The Storage and Interpretation of Cabal Packages"
+group: "3D"   
 sorts: 54  
 terms: "programing"  
 owner: Syah Bandan Nuzi  
-description: Description of the Haskell programming language, storage and identification of serialized packages
+description: "Description of the Haskell programming language, The Storage and Interpretation of Cabal Packages"
 ---
 
 ## General 
-## 3. __Penyimpanan dan Identifikasi Paket yang dicabalisasi__  
+__The Storage and Interpretation of Cabal Packages__  
 
 Albert Y. C. Lai, trebla [at] vex [dot] net  
 

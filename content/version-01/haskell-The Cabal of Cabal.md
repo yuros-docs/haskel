@@ -1,15 +1,15 @@
 ---
 date: 2026-12-27T09:00:00+07:00  
-title: Kelompok Rahasia dari Kelompok Rahasia  
-group: 3D  
+title: "The Cabal of Cabal"
+group: "3D"  
 sorts: 55  
 terms: "programing"  
 owner: Syah Bandan Nuzi  
-description: Description of the Haskell programming language, The Cabal of Cabal
+description: "Description of the Haskell programming language, The Cabal of Cabal"
 ---
 
 ## General  
-## 4. __Kelompok Rahasia dari Kelompok Rahasia__   
+__The Cabal of Cabal__   
 
 Albert Y. C. Lai, trebla [at] vex [dot] net
 > ca·bal kata benda: muslihat dan intrik dari sekelompok orang yang bersatu secara rahasia dalam sebuah persekongkolan
@@ -294,7 +294,7 @@ Jika Anda belum punya alat sandbox, Anda bisa melakukannya secara manual—lihat
 ---
 ## Attribute
 
-Fokus pada Konfigurasi .cabal/config, constraint versi & modul, repo lokal/jarak jauh, perbedaan cabal install vs Setup install, dan pustaka dinamis
+- Fokus pada Konfigurasi .cabal/config, constraint versi & modul, repo lokal/jarak jauh, perbedaan cabal install vs Setup install, dan pustaka dinamis
 
 ---
 ## Example

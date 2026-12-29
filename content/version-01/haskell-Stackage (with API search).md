@@ -86,6 +86,16 @@ Tidak ada code/kodingan
 Tidak ada
 
 ---
+## Technical Summary  
+- Konsistensi dependensi: Setiap snapshot LTS atau Nightly mengunci set paket yang teruji dapat dibangun bersama.
+- Alur penggunaan: Umumnya dipakai lewat Stack (resolver), tetapi bisa juga dirujuk sebagai acuan kompatibilitas paket di luar Stack.
+
+---
+## Spesifications  
+- Jenis rilis: LTS (Long Term Support) dan Nightly.
+- Kebijakan paket: Subset Hackage, tanpa patch internal pada paket.
+
+---
 ## Compability  
 
 | Alat / Komponen | Cocok? | Keterangan singkat |

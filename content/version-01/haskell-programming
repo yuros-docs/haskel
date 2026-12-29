@@ -1,0 +1,22 @@
+---
+date: 2026-12-29 09:00:00 +0700
+title: Pemrograman Haskell dari Prinsip Dasar
+group:
+sorts: 2
+terms: programing
+owner: Ni Wayan Nayaka Sanjiwani
+description: Pengenalan buku Haskell Programming from First Principles karya Christopher Allen dan Julie Moronuki
+---
+
+## General
+
+Judul asli: *Haskell Programming from First Principles*
+
+*Haskell Programming from First Principles* adalah buku karya Christopher Allen dan Julie Moronuki yang mengajarkan Haskell dan pemrograman fungsional murni mulai dari dasar.
+
+Buku ini ditujukan bagi pemula maupun pemrogram berpengalaman. Pembaca yang baru belajar pemrograman tidak perlu menguasai bahasa pemrograman lain terlebih dahulu.
+
+Pembahasannya diawali dengan *lambda calculus* sebagai landasan pemrograman fungsional, lalu berkembang hingga topik lanjutan seperti *parser combinator*, komposisi tipe, dan *monad transformer*.
+
+Informasi lebih lanjut tersedia di [situs resmi buku](https://haskellbook.com/).
+

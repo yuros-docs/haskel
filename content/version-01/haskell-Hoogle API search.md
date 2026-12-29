@@ -1,15 +1,16 @@
 ---
 date: 2026-12-27T09:00:00+07:00  
-title: Pencarian API Hoogle  
-group: 3D  
+title: "Hoogle API search"  
+group: "3D"  
 sorts: 56  
 terms: "programing"  
 owner: Syah Bandan Nuzi  
-description: Description of the Haskell programming language, Hoogle API search
+description: "Description of the Haskell programming language, Hoogle API search"
 ---
 
 ## General  
-## 5. __Pencarian API Hoogle__
+
+__Hoogle API search__
 Selamat datang di Hoogle
 Hoogle adalah mesin pencari API Haskell, yang memungkinkan Anda mencari pustaka Haskell di Stackage berdasarkan nama fungsi, atau berdasarkan perkiraan tanda tangan tipe.
 ```
@@ -32,16 +33,22 @@ Saya sangat tertarik dengan umpan balik apa pun yang Anda berikan. Silakan kirim
 
 ---
 ## Example
-1. Cari berdasarkan nama fungsi
-`map`  
+1. Cari fungsi fold dengan akumulator ketat  
+```
+foldl' (b -> a -> b) -> b -> t a -> b
+```
 2. Cari berdasarkan tanda tangan tipe umum
+```
 `(a -> b) -> [a] -> [b]`
-3. Cari berdasarkan tipe dengan batasan kelas tipe (typeclass)  
-`Ord a => [a] -> [a]`
-4. Cari modul dan fungsi spesifik
-`Data.Set.insert`
-5. Filter paket tertentu lalu cari fungsi (dan contoh CLI)
-`+bytestring concat`
+```
+4. Cari combinator traverse untuk struktur Maybe
+```
+Traversable t => (a -> Maybe b) -> t a -> Maybe (t b)
+```
+5. Cari operasi bifunctor pada pasangan nilai
+```
+Bifunctor p => (a -> b) -> (c -> d) -> p a c -> p b d
+```
 
 ---
 ## Security and Privacy

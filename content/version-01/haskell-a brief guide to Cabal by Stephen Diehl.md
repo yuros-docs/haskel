@@ -1,16 +1,18 @@
 ---
 date: 2026-12-25T09:00:00+07:00  
-title: Panduan Singkat Cabal karya Stephen Diehl
-group: 3D 
+title: "Stephen Diehl’s Cabal Quickstart"
+group: "3D" 
 sorts: 53   
 terms: "programing" 
 owner: Syah Bandan Nuzi
-description: A description of the Haskell programming language, and a brief guide to Cabal by Stephen Diehl
+description: "A description of the Haskell programming language, Stephen Diehl’s Cabal Quickstart"
 --- 
 
 ## General
-## 2. Panduan Singkat Cabal karya Stephen Diehl
-### Hal-hal yang Kuharap Kuketahui Saat Belajar Haskell Versi 2.5  
+__Stephen Diehl’s Cabal Quickstart__  
+
+Hal-hal yang Kuharap Kuketahui Saat Belajar Haskell Versi 2.5  
+
 __Versi__  
 Ini adalah draf utama kelima dari dokumen ini sejak tahun 2009.  
 - Versi HTML  

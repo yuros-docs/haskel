@@ -1,16 +1,14 @@
 ---
 date: 2026-12-28T09:00:00+07:00
-title: Stackage (dengan Pencarian API)
-group: 3D
+title: "Stackage (with API search)"
+group: "3D"
 sorts: 58
 terms: "programing"
 owner: Syah Bandan Nuzi
-description: Haskell programming language description, Stackage (with API search)
+description: "Haskell programming language description, Stackage (with API search)"
 ---
 
-## General
-## 7. __Stackage (dengan Pencarian API)__
-
+## General  
 __Set paket Haskell yang stabil__  
 - Distribusi paket Haskell yang kompatibel dari Hackage yang dapat dibangun bersama.
 - Stackage adalah proyek komunitas: cara menambahkan paket ke Stackage
@@ -77,8 +75,32 @@ Saat ini, layanan tersebut disediakan oleh Haskell Foundation .
 
 ---
 ## Example  
-
-Tidak ada code/kodingan
+1. Mengunci snapshot LTS 25.2 pada stack.yaml
+```
+resolver: lts-25.2
+packages:
+  - .
+```
+2. Menguji kompatibilitas dengan kanal Nightly
+```
+stack --resolver nightly-2026-12-26 build
+stack --resolver nightly-2026-12-26 test
+```
+3. Inisialisasi proyek baru dengan resolver LTS tertentu
+```
+stack new proyek-haskell --resolver lts-25.2
+cd proyek-haskell && stack setup
+```
+4. Menyelaraskan cabal.project dengan index-state snapshot
+```
+packages: ./*.cabal
+index-state: 2026-12-26T00:00:00Z
+```
+5. Menjalankan REPL/GHCI sesuai resolver aktif
+```
+stack --resolver lts-25.2 ghci
+:set prompt "lts-25.2> "
+```
 
 ---
 ## Security and Privacy  

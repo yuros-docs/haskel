@@ -63,6 +63,31 @@ main :: IO ()
 main = print (runExactlyOne (ExactlyOne 5))
 ```
 
+### Code snippet 4: Fungsi pada Optional
+
+```haskell
+data Optional a = Full a | Empty
+
+valueOr :: a -> Optional a -> a
+valueOr _ (Full a) = a
+valueOr d Empty = d
+
+main :: IO ()
+main = print (valueOr 0 (Full 8))
+```
+
+### Code snippet 5: Functor sederhana
+
+```haskell
+newtype Box a = Box a deriving Show
+
+instance Functor Box where
+  fmap f (Box a) = Box (f a)
+
+main :: IO ()
+main = print (fmap (+ 1) (Box 2))
+```
+
 ## Security and Privacy
 
 **Periksa asal repositori** sebelum menjalankan kode. **Jangan memasukkan kata sandi atau token** ke dalam kode yang diunggah ke GitHub.

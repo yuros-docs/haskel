@@ -49,6 +49,16 @@ Saya sangat tertarik dengan umpan balik apa pun yang Anda berikan. Silakan kirim
 Tidak ada
 
 ---
+## Technical Summary
+- Mode pencarian: Mendukung pencocokan nama fungsi (map), jalur modul (Data.Set.insert), filter paket (+bytestring), dan perkiraan tanda tangan tipe (termasuk typeclass constraint seperti Ord a => ...).
+- Cakupan dokumentasi: Menjembatani pencarian cepat pustaka Stackage; instalasi lokal (CLI) dan integrasi editor/browser dirujuk ke Manual Hoogle.
+
+---
+## Spesifications
+- Jenis alat: Mesin pencari API Haskell (web & opsi CLI/integrasi).
+- Sintaks kueri contoh: <fungsi>, <Modul.fungsi>, +<paket> <fungsi>, <signature tipe>.
+
+---
 ## Compability  
 
 | Alat / Komponen | Cocok? | Keterangan singkat |

@@ -143,6 +143,18 @@ main = defaultMain
 Tidak ada
 
 ---
+## Technical Summary  
+
+- Haddock mengekstrak komentar ke HTML dengan tautan sumber; Tasty menyatukan unit test, property test, golden test, dan benchmark, sementara doctest memverifikasi contoh di komentar.
+- cabal init menghasilkan berkas .cabal dan kerangka direktori; cabal build mengompilasi target menggunakan toolchain yang dikelola GHCup.
+
+---
+## Spesifications  
+
+- GHCup untuk mengelola GHC, Cabal, dan Haskell Language Server.
+- Keluaran dokumentasi: HTML statis hasil Haddock dengan opsi tautan kode sumber dan pembukaan otomatis.
+
+---
 ## Compability  
 
 | Alat / Komponen | Cocok? | Keterangan singkat |

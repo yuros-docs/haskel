@@ -1382,6 +1382,16 @@ documentation: True
 Tidak ada
 
 ---
+## Technical Summary
+- Cakupan modul: Membahas Functor dan Applicative (beserta perumusannya sebagai Monoidal) sebagai abstraksi aljabar/teori kategori di antara container dan konteks komputasi berefek.
+- Mekanisme Functor: Menggunakan fmap :: (a -> b) -> f a -> f b (sinonim infiks (<$>)) dan (<$) untuk mengubah nilai di dalam struktur tanpa mengubah bentuk atau konteksnya.
+
+---
+## Spesifications  
+- Kelas tipe inti: Functor (Prelude / Data.Functor) dan Applicative (Control.Applicative), keduanya mensyaratkan konstruktor tipe ber-kind * -> *.
+- Hukum Functor: Identitas (fmap id = id) dan komposisi (fmap (g . h) = fmap g . fmap h).
+
+---
 ## Compability  
 
 | Alat / Komponen | Cocok? | Keterangan singkat |

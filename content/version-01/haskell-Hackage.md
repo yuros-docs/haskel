@@ -74,6 +74,16 @@ Tidak ada kodingan/code
 Tidak ada
 
 ---
+## Technical Summary 
+- Format distribusi: Menerima tarball Cabal standar (sdist) dan menyajikan sumber daya dalam JSON serta HTML.
+- Kurasi & versi: Mengacu pada PVP untuk paket terkurasi, dengan opsi pengecualian lewat x-curation dan pelacakan versi yang disarankan/dihentikan.
+
+---
+## Spesifications  
+- Format arsip: Tarball terkompresi hasil Cabal sdist.
+- Format API: JSON dan HTML (dengan dokumentasi API tergenerate).
+
+---
 ## Compability
 
 | Alat / Komponen | Cocok? | Keterangan singkat |

@@ -1,17 +1,16 @@
 ---
 date: 2026-12-28T09:00:00+07:00
-title: Pustaka Hierarkis Haskell
-group: 3D
+title: "Haskell Hierarchical Libraries"
+group: "3D"
 sorts: 60
 terms: "programing"
 owner: Syah Bandan Nuzi
-description: Description of the Haskell programming language, Haskell Hierarchical Libraries
+description: "Description of the Haskell programming language, Haskell Hierarchical Libraries"
 ---
 
 ## General
-## 9. Pustaka Hierarkis Haskell
----
-### Control.Applicative
+__Haskell Hierarchical Libraries__    
+__Control.Applicative__  
 
 Modul ini menjelaskan struktur perantara antara `Functor` dan `Monad` (secara teknis, *lax monoidal functor* yang kuat). Dibandingkan dengan `Monad`, antarmuka ini tidak memiliki kekuatan penuh dari operasi pengikatan `(>>=)`, tetapi:
 
@@ -265,9 +264,9 @@ printValidScores scores = do
   forM_ scores $ \s -> do
     guard (s >= 0 && s <= 100)
     putStrLn ("Nilai valid: " ++ show s)
-```
----
-### Control.Concurrent  
+```  
+
+__Control.Concurrent__    
 
 Modul ini menyediakan antarmuka konkurensi ringan (*green threads*) di Haskell, komunikasi antar-thread berbasis `MVar` (dan abstraksi di `Control.Concurrent.MVar`, `Chan`, `QSem`, `QSemN`), serta dukungan *bound threads* dan catatan runtime GHC.
 
@@ -357,8 +356,8 @@ checkRuntime = do
     putStrLn ("ForkOn 0 bound: " ++ show b)
   threadDelay 200000
 ```
----
-### Data.List (`base-4.22.1.0`)  
+
+__Data.List (`base-4.22.1.0`)__    
 
 Modul inti untuk operasi *single-linked list* (`[a]` / `List a`, dibangun dengan `(:)` dan `[]`). Cocok untuk *traversal* berurutan, bukan akses acak $O(1)$.
 
@@ -427,8 +426,8 @@ powersOfTwo n = take n (iterate (* 2) 1)
 mergeRows :: [String] -> [Int] -> [Double] -> [String]
 mergeRows = zipWith3 (\name qty price -> name ++ ": " ++ show (fromIntegral qty * price))
 ```
----
-### Data.ByteString (`bytestring-0.12.2.0`)  
+
+__Data.ByteString (`bytestring-0.12.2.0`)__    
 
 Vektor byte 8-bit (`Word8`) ketat yang disimpan dalam *pinned memory* (`ForeignPtr`), efisien untuk data besar dan *interop* C; disarankan diimpor `qualified` (mis. `import qualified Data.ByteString as B`) dan menyusun bagian besar lewat `Data.ByteString.Builder`.  
 
@@ -503,8 +502,8 @@ processBinaryFile src dst = do
   B.writeFile dst content
   B.useAsCString content consumeCString
 ```
----
-### Data.Map
+
+__Data.Map__  
 
 Re-ekspor antarmuka malas (*lazy*) dari `Data.Map.Lazy` untuk struktur `Map k v` (kamus/pemetaan kunci `k` ke nilai `v` berbasis pohon biner seimbang ukuran/bobot, ketat pada kunci dan malas pada nilai). Disarankan diimpor `qualified` (mis. `import qualified Data.Map as Map`) agar tidak bentrok dengan `Prelude`.  
 
@@ -566,8 +565,8 @@ import qualified Data.Map as Map
 exportSorted :: Map.Map String Int -> [(String, Int)]
 exportSorted = Map.toAscList . Map.delete "draft"
 ```
----
-### Data.Text
+
+__Data.Text__  
 
 Implementasi teks Unicode yang padat, cepat, dan efisien dalam waktu/ruang; disarankan diimpor `qualified` (mis. `import qualified Data.Text as T`) agar tidak bentrok dengan `Prelude`. Untuk normalisasi, regex, atau lokal penuh, gunakan `text-icu`.  
 
@@ -637,8 +636,8 @@ textSummary t =
       spaces    = T.foldl' (\acc c -> if c == ' ' then acc + 1 else acc) 0 t
   in (asciiOnly, totalLen, spaces)
 ```
----
-### Foreign.Ptr
+
+__Foreign.Ptr__  
 
 Modul FFI untuk pointer bertipe ke data eksternal (`Ptr`), pointer fungsi (`FunPtr`), dan tipe integral konversi alamat tanpa kehilangan data (`IntPtr`, `WordPtr`); biasanya diimpor lewat `Foreign`.
 
@@ -702,8 +701,8 @@ cleanupCallback cb
   | cb == nullFunPtr = pure ()
   | otherwise      = freeHaskellFunPtr cb
 ```
----
-### System.Process.Environment.OsString (`process-1.6.30.0`)
+
+__System.Process.Environment.OsString (`process-1.6.30.0`)__  
 
 Utilitas lingkungan proses berbasis `OsString` (tersedia sejak `process-1.6.26.0`) untuk menangani argumen dan variabel lingkungan secara aman lintas-OS tanpa kehilangan representasi asli.
 
@@ -768,8 +767,8 @@ auditProcessEnv = do
   envs <- getEnvironment
   putStrLn ("Args: " ++ show (length args) ++ ", Env vars: " ++ show (length envs))
 ```
---- 
-### Debug.Trace  
+ 
+__Debug.Trace__    
 
 Modul utilitas untuk *debugging* ala `printf` dan *eventlog profiling* (khususnya di GHC). **Tidak untuk kode produksi** karena melanggar transparansi referensial (`trace*` murni mengevaluasi pesan secara penuh sebelum mencetak ke `stderr`/konsol debug Windows).
 
@@ -833,8 +832,8 @@ profiledJob = do
   traceMarkerIO "END_PHASE_PARSE"
   flushEventLog
 ```
----
-### Distribution.Simple  
+
+__Distribution.Simple__    
 
 Antarmuka CLI untuk sistem *build* Simple pada skrip `Setup.hs` Cabal (menangani `configure`, `build`, `install`, `register`, dll.); re-ekspor `Distribution.Package`, `Distribution.Version`, `Distribution.License`, `Distribution.Simple.Compiler`, dan `Language.Haskell.Extension`.
 
@@ -896,8 +895,8 @@ import Distribution.Simple (defaultMainNoRead)
 runFromDescription :: GenericPackageDescription -> IO ()
 runFromDescription = defaultMainNoRead
 ```
----
-### Documentation.Haddock (`haddock-api-2.33.1`)
+
+__Documentation.Haddock (`haddock-api-2.33.1`)__  
 
 API eksperimental dasar yang mengekspos komponen internal Haddock (alat pembuat dokumentasi pustaka Haskell); antarmuka ini tidak dijamin stabil antar-rilis.
 
@@ -970,8 +969,8 @@ runHaddockCli args =
   haddock args `catch` \(ex :: HaddockException) ->
     putStrLn ("Haddock gagal: " ++ show ex)
 ```
----
-### GHC.Base (`base-4.22.1.0`)
+
+__GHC.Base (`base-4.22.1.0`)__  
 
 Modul internal GHC (tidak portabel, ekstensi GHC) yang memuat tipe, kelas, dan primitif dasar seperti `IO`, `Bool`, `Char`, `Ordering`, `Module`, `TyCon`, `SPEC`, serta `isTrue#`.
 
@@ -1031,8 +1030,8 @@ sumStrictLoop :: SPEC -> Int -> Int -> Int
 sumStrictLoop SPEC 0 acc = acc
 sumStrictLoop SPEC n acc = sumStrictLoop SPEC (n - 1) (acc + n)
 ```
----
-### GHCi.Debugger (`ghci-9.14.2`)
+
+__GHCi.Debugger (`ghci-9.14.2`)__  
 
 Antarmuka tingkat rendah RTS/GHCi untuk mengontrol *debugger* (*single-step*, *stop-after-return*, *exception flag*, dan *callback breakpoint*).
 
@@ -1107,8 +1106,8 @@ import GHCi.Debugger (BreakpointCallback, breakPointIOAction)
 readBreakpointSlot :: IO (StablePtr BreakpointCallback)
 readBreakpointSlot = peek (breakPointIOAction :: Ptr (StablePtr BreakpointCallback))
 ```
----
-### Graphics.Win32.Window (`Win32-2.14.2.2`)
+
+__Graphics.Win32.Window (`Win32-2.14.2.2`)__  
 
 Deklarasi FFI untuk registrasi kelas, pembuatan, siklus hidup, tata letak, dan *event loop* jendela Win32.
 
@@ -1205,8 +1204,8 @@ repositionOrClose title shouldClose = do
       | shouldClose -> destroyWindow hwnd
       | otherwise   -> moveWindow hwnd 100 100 640 480 True
 ```
----
-### Bahasa.Haskell.Extension (`Cabal-syntax-3.16.1.0`)
+
+__Bahasa.Haskell.Extension (`Cabal-syntax-3.16.1.0`)__  
 
 Representasi dialek bahasa dan ekstensi `LANGUAGE` Haskell untuk berkas `.cabal` serta utilitas klasifikasi/daftar ekstensi GHC.
 
@@ -1269,8 +1268,8 @@ modernGhcOverrides =
   , DisableExtension CPP
   ]
 ```
----
-### Media.Win32 (`Win32-2.14.2.2`)
+
+__Media.Win32 (`Win32-2.14.2.2`)__  
 
 Binding *sementara* (tidak portabel, khusus Windows Win32 API) untuk antarmuka multimedia MCI (*Media Control Interface*).
 
@@ -1333,8 +1332,8 @@ queryMciStatusRaw =
         _ <- c_mciGetErrorString errCode buf 256
         pure ()
 ```
----
-### Numeric.Natural (`base-4.22.1.0`)
+
+__Numeric.Natural (`base-4.22.1.0`)__  
 
 Tipe bilangan cacah/asli presisi sembarang `Natural` (tersedia sejak `base-4.8.0.0`, *Safe Haskell*: Safe).
 
@@ -1390,8 +1389,8 @@ packItems :: Natural -> Natural -> (Natural, Natural)
 packItems _     0        = (0, 0)
 packItems total boxSize  = total `divMod` boxSize
 ```
----
-### Prelude.Experimental (`ghc-experimental-9.1402.0`)
+
+__Prelude.Experimental (`ghc-experimental-9.1402.0`)__  
 
 Fitur eksperimental/tidak stabil dari pustaka standar & internal GHC (*Safe Haskell*: Trustworthy).
 
@@ -1445,8 +1444,8 @@ import Prelude.Experimental (List)
 validateAll :: (a -> Maybe b) -> List a -> Maybe (List b)
 validateAll = traverse
 ```
----
-### Text.Parsec (`parsec-3.1.18.0`)  
+
+__Text.Parsec (`parsec-3.1.18.0`)__    
 
 Kombinator *parser* monadik untuk *stream* karakter atau token kustom (re-ekspor `Text.Parsec.Char` di bagian penguraian karakter).
 
@@ -1528,8 +1527,8 @@ formatParseError err =
   where
     pos = errorPos err
 ```
----
-### Trace.Hpc.Mix (`hpc-0.7.0.2`)
+
+__Trace.Hpc.Mix (`hpc-0.7.0.2`)__  
 
 Tipe data dan rutinitas baca/tulis berkas indeks cakupan kode per-modul (`.mix`) untuk HPC.
 
@@ -1590,8 +1589,8 @@ buildCoverageTree :: Mix -> [MixEntryDom [String]]
 buildCoverageTree (Mix _ _ _ _ entries) =
   createMixEntryDom [ (pos, show lbl) | (pos, lbl) <- entries ]
 ```
----
-### Type.Reflection (`base-4.22.1.0`)
+
+__Type.Reflection (`base-4.22.1.0`)__  
 
 Representasi tipe terindeks (`TypeRep a`) dan kesetaraan proposisional yang aman untuk refleksi tipe di runtime (*Safe Haskell*: Safe).
 
@@ -1684,8 +1683,8 @@ exampleTag x = someTypeRep (Proxy `asTypeOf` Proxy)
   where
     _ = typeOf x
 ```
----
-### Unsafe.Coerce (`base-4.22.1.0`)
+
+__Unsafe.Coerce (`base-4.22.1.0`)__  
 
 Melewati *type checker* GHC untuk memaksa tipe (*Safe Haskell*: None). Sangat rawan *undefined behavior* dan korupsi memori.
 

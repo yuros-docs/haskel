@@ -135,5 +135,4 @@ Sama seperti proyek interpreter lain, masukan dari pengguna harus dianggap belum
 
 Daftar referensi memakai gaya sitasi APA.
 
-- Wespiser, A. (2016, November 28). *Write you a Scheme, version 2*. https://wespiser.com/writings/wyas/home.html
-
+- Wespiser, A. (2016). *Write you a Scheme, version 2*. https://wespiser.com/writings/wyas/home.html

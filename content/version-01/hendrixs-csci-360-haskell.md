@@ -52,6 +52,63 @@ main :: IO ()
 main = print (interp (Bin Times (Bin Plus (Lit 2) (Lit 3)) (Lit 4)))
 ```
 
+## Code snippet 2: Token sederhana
+
+```haskell
+data Token = Num Int | Plus deriving Show
+
+lexer :: String -> [Token]
+lexer = map toToken . words
+  where toToken "+" = Plus
+        toToken n = Num (read n)
+
+main :: IO ()
+main = print (lexer "2 + 3")
+```
+
+### Code snippet 3: Parsing penjumlahan
+
+```haskell
+total :: [String] -> Maybe Int
+total [n] = Just (read n)
+total (n:"+":rest) = (read n +) <$> total rest
+total _ = Nothing
+
+main :: IO ()
+main = print (total (words "1 + 2 + 3"))
+```
+
+### Code snippet 4: Pemeriksaan tipe
+
+```haskell
+data Expr = I Int | B Bool | Add Expr Expr
+data Type = TInt | TBool deriving (Show, Eq)
+
+typeOf :: Expr -> Maybe Type
+typeOf (I _) = Just TInt
+typeOf (B _) = Just TBool
+typeOf (Add a b)
+  | typeOf a == Just TInt && typeOf b == Just TInt = Just TInt
+  | otherwise = Nothing
+
+main :: IO ()
+main = print (typeOf (Add (I 1) (B True)))
+```
+
+### Code snippet 5: DSL kecil
+
+```haskell
+data Cmd = Up | Down
+
+run :: [Cmd] -> Int
+run = sum . map step
+  where step Up = 1
+        step Down = -1
+
+main :: IO ()
+main = print (run [Up, Up, Down])
+```
+
 ## Security and Privacy
 
 Interpreter yang menerima masukan bebas harus **membatasi operasi** yang boleh dijalankan agar tidak disalahgunakan.

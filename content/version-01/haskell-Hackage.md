@@ -1,17 +1,16 @@
 ---
 date: 2026-12-27T09:00:00+07:00
-title: Hackage
-group: 3D
+title: "Hackage"
+group: "3D"
 sorts: 57
 terms: "programing"
 owner: Syah Bandan Nuzi
-description: Haskell programming language description on Hackage
+description: "Haskell programming language description on Hackage"
 ---
 
 ## General  
-## Hackage  
-
-__Hackage: Repositori Paket Haskell__   
+ 
+__Hackage: Repositori Paket Haskell__ 
 Hackage adalah arsip paket pusat perangkat lunak sumber terbuka komunitas Haskell . Hackage telah online sejak Januari 2007 dan terus berkembang. Anda dapat menerbitkan pustaka dan program atau mengunduh dan menginstal paket dengan alat seperti cabal-install (atau melalui pengelola paket distribusi Anda).  
 
 __Unduhan Paket__  
@@ -65,9 +64,26 @@ Kode program Hackage saat ini dipelopori oleh Well-Typed . Situs web ini dikelol
 
 ---
 ## Example  
-
-Tidak ada kodingan/code  
-
+1. Membuat tarball rilis standar dengan cabal sdist
+```
+cabal sdist
+```
+2. Mengunggah paket kandidat untuk uji coba sebelum rilis utama
+```
+cabal upload --candidate dist-newstyle/sdist/nama-paket-1.0.0.0.tar.gz
+```
+3. Mempublikasikan paket final ke indeks utama Hackage
+```
+cabal upload dist-newstyle/sdist/nama-paket-1.0.0.0.tar.gz
+```
+4. Menentukan pengecualian kurasi di berkas .cabal (x-curation)
+```
+x-curation: uncurated
+```
+5. Mengambil metadata paket dalam format JSON dari API Hackage
+```
+curl -H "Accept: application/json" https://hackage.haskell.org/package/text
+```
 ---
 ## Security and Privacy  
 

@@ -1770,6 +1770,16 @@ aliasAddr = unsafeCoerceAddr
 Tidak ada
 
 ---
+## Technical Summary
+- Konkurensi GHC: forkIO membuat green thread daemon; forkOS/afinitas CPU bergantung pada RTS -threaded dan +RTS -N.
+- Struktur data: [a] untuk traversal sekuensial; ByteString (ketat, Word8, pinned) untuk I/O biner; Map k v ($O(\log n)$) untuk kamus terurut; Text untuk teks Unicode.
+
+---
+## Spesifications  
+- Kompleksitas Data.Map: Operasi tunggal $O(\log n)$; operasi himpunan $O(m \log(n/m + 1))$ dengan $m$ kurang dari atau sama dengan $n$.
+- Tipe Foreign.Ptr: Ptr a, FunPtr a, IntPtr, WordPtr.
+
+---
 ## Compability   
 
 | Alat / Komponen | Cocok? | Keterangan singkat |

@@ -1,9 +1,9 @@
 ---
-date: 2026-12-28 09:31:28 +0700
+date: 2026-12-28T09:31:28 +0700
 title: Bob Ippolito's Getting Started with Haskell
-group: Online Resources
+group: haskel
 sorts: 1
-terms: haskell
+terms: programing
 owner: Muhammad Rizki Guntara
 description: Panduan praktis untuk pemula yang sudah terbiasa dengan bahasa lain agar cepat mulai menulis proyek Haskell.
 ---

@@ -1,9 +1,9 @@
 ---
 date: 2026-12-29 12:02:14 +0700
 title: Cabal User Guide
-group: Manuals & Tools
+group: haskel
 sorts: 6
-terms: haskell
+terms: programing
 owner: Muhammad Rizki Guntara
 description: Panduan lengkap penggunaan Cabal untuk mengatur konfigurasi proyek, dependensi, pengujian, dan publikasi paket Haskell.
 ---

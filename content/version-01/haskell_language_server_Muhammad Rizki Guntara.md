@@ -1,9 +1,9 @@
 ---
 date: 2026-12-29 12:25:42 +0700
 title: Haskell Language Server
-group: Manuals & Tools
+group: haskel
 sorts: 7
-terms: haskell
+terms: programing
 owner: Muhammad Rizki Guntara
 description: Server berbasis Language Server Protocol (LSP) untuk menghadirkan fitur IDE modern seperti autocomplete, diagnostic error, dan hover tipe pada editor Haskell.
 ---

@@ -1,9 +1,9 @@
 ---
-date: 2026-12-29 13:23:40 +0700
+date: 2026-12-29T13:23:40 +0700
 title: Haddock User Guide
-group: Manuals & Tools
+group: haskel
 sorts: 9
-terms: haskell
+terms: programing
 owner: Muhammad Rizki Guntara
 description: Panduan resmi Haddock untuk menulis komentar dokumentasi API dan menghasilkan halaman HTML dokumentasi pustaka Haskell.
 ---

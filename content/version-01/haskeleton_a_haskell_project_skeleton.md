@@ -1,9 +1,9 @@
 ---
 date: 2026-12-29T13:57:05 +0700
 title: "Haskeleton: A Haskell Project Skeleton"
-group: Manuals & Tools
+group: haskel
 sorts: 10
-terms: haskell
+terms: programing
 owner: Muhammad Rizki Guntara
 description: Contoh templat kerangka proyek Haskell yang rapi dan terstruktur untuk memisahkan library, executable, pengujian, dan benchmark.
 ---

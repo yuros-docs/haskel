@@ -1,7 +1,7 @@
 ---
-date: 2026-12-28 
+date: 2026-12-28T09:00:00+07:00
 title: Data61 (NICTA) Functional Programming Course
-group: Haskell
+group: haskell
 sorts: 4
 terms: programing
 owner: Elliya Ayu Pratiwi
@@ -10,7 +10,7 @@ description: Latihan pemrograman fungsional dengan Haskell
 
 ## General
 
-Kumpulan latihan di GitHub karya Tony Morris dan Mark Hibberd. Disusun secara berurutan untuk mengajarkan konsep pemrograman fungsional dengan Haskell. NICTA kini bernama Data61.
+Kumpulan latihan di GitHub karya **Tony Morris** dan **Mark Hibberd**. Disusun secara berurutan untuk mengajarkan konsep pemrograman fungsional dengan Haskell. NICTA kini bernama **Data61**.
 
 ## Attribute
 
@@ -96,11 +96,11 @@ main = print (fmap (+ 1) (Box 2))
 
 Belajar dengan **melengkapi latihan** di dalam kode. Sangat bergantung pada tipe; perintah `:type` dan `:info` di GHCi membantu.
 
-## Specifications
+## Spesifications
 
 Membutuhkan **GHC versi 7.10** atau lebih baru menurut petunjuk kursus.
 
-## Compatibility
+## Compability
 
 | Teknologi | Keterangan |
 |---|---|
@@ -112,3 +112,4 @@ Membutuhkan **GHC versi 7.10** atau lebih baru menurut petunjuk kursus.
 
 - haskell.org. (n.d.). *Documentation*. https://www.haskell.org/documentation/
 - Morris, T., & Hibberd, M. (n.d.). *Functional programming course* [Source code]. GitHub. https://github.com/system-f/fp-course
+- Marlow, S. (Ed.). (2010). *Haskell 2010 language report*. https://haskell.org/onlinereport/haskell2010/

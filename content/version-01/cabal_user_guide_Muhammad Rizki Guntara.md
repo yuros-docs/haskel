@@ -1,5 +1,5 @@
 ---
-date: 2026-12-29 12:02:14 +0700
+date: 2026-12-29T12:02:14 +0700
 title: Cabal User Guide
 group: haskel
 sorts: 6

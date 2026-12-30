@@ -1,7 +1,7 @@
 ---
 date: 2026-12-24T09:00:00+07:00
 title: "Haskell dari Dasar"
-group: ""
+group: "haskel"
 sorts: 1
 terms: "programing"
 owner: Ni Wayan Nayaka Sanjiwani

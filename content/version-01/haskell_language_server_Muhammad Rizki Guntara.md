@@ -1,5 +1,5 @@
 ---
-date: 2026-12-29 12:25:42 +0700
+date: 2026-12-29T12:25:42 +0700
 title: Haskell Language Server
 group: haskel
 sorts: 7

@@ -1,7 +1,7 @@
 ---
 date: 2026-12-28T09:00:00+07:00
 title: "University of Pennsylvania's CIS 194"
-group:
+group: haskell
 sorts: 3
 terms: programing
 owner: Elliya Ayu Pratiwi

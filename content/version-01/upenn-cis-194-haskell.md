@@ -1,16 +1,16 @@
 ---
-date: 2026-12-28 
-title: University of Pennsylvania's CIS 194
-group: Haskell
+date: 2026-12-28T09:00:00+07:00
+title: "University of Pennsylvania's CIS 194"
+group:
 sorts: 3
 terms: programing
 owner: Elliya Ayu Pratiwi
-description: Mata kuliah pengantar Haskell dari University of Pennsylvania
+description: "Mata kuliah pengantar Haskell dari University of Pennsylvania"
 ---
 
 ## General
 
-Mata kuliah pengantar yang gratis (Musim Semi 2013, Brent Yorgey) dan direkomendasikan haskell.org untuk pemula. Tiga perempat awal membahas pemrograman fungsional murni, lazy, dan bertipe; sisanya studi kasus.
+Mata kuliah pengantar yang **gratis** (Musim Semi 2013, **Brent Yorgey**) dan direkomendasikan haskell.org untuk pemula. Tiga perempat awal membahas **pemrograman fungsional murni**, lazy, dan bertipe; sisanya studi kasus.
 
 ## Attribute
 
@@ -88,11 +88,11 @@ Materi dapat dibaca tanpa akun. Waspadai salinan jawaban tugas di repositori pub
 
 Mencakup **tipe data aljabar**, pola rekursi, polimorfisme, Prelude, fungsi tingkat tinggi, dan **inferensi tipe**.
 
-## Specifications
+## Spesifications
 
 Berkas sumber berakhiran `.hs` atau `.lhs` (literate Haskell). Memakai **GHC dan GHCi**.
 
-## Compatibility
+## Compability
 
 | Teknologi | Keterangan |
 |---|---|

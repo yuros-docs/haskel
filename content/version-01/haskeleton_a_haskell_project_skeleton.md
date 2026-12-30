@@ -1,5 +1,5 @@
 ---
-date: 2026-12-29 13:57:05 +0700
+date: 2026-12-29T13:57:05 +0700
 title: "Haskeleton: A Haskell Project Skeleton"
 group: Manuals & Tools
 sorts: 10

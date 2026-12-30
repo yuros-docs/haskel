@@ -1,7 +1,7 @@
 ---
-date: 2026-12-28 
+date: 2026-12-28T09:00:00+07:00
 title: University of Helsinki's Haskell MOOC
-group: Haskell
+group: haskell
 sorts: 7
 terms: programing
 owner: Elliya Ayu Pratiwi
@@ -10,7 +10,7 @@ description: Kursus daring terbuka pemrograman fungsional dengan Haskell
 
 ## General
 
-Kursus daring terbuka yang dapat dipelajari sesuai kecepatan sendiri. Terdiri dari dua bagian, masing-masing 5 ECTS bagi mahasiswa Universitas Helsinki. Penyusun materi antara lain Joel Kaasinen dan John Lang.
+Kursus daring terbuka yang dapat dipelajari **sesuai kecepatan sendiri**. Terdiri dari **dua bagian**, masing-masing **5 ECTS** bagi mahasiswa Universitas Helsinki. Penyusun materi antara lain Joel Kaasinen dan John Lång.
 
 ## Attribute
 
@@ -94,11 +94,11 @@ Pengiriman jawaban memakai fitur login di situs kursus. Gunakan **kata sandi yan
 
 Latihan berupa berkas Haskell yang dilengkapi; mencakup **rekursi**, **kelas tipe**, Functor, hingga **Monad**.
 
-## Specifications
+## Spesifications
 
 Repositori latihan memakai **Stack**; pembaruan yang ditemukan menyebut **GHC 9.2.8**.
 
-## Compatibility
+## Compability
 
 | Teknologi | Keterangan |
 |---|---|
@@ -109,6 +109,7 @@ Repositori latihan memakai **Stack**; pembaruan yang ditemukan menyebut **GHC 9.
 | **Ubuntu** | Mungkin perlu zlib1g-dev dan libncurses-dev |
 | **Fedora** | Mungkin perlu ncurses-devel |
 | **ARM + GHC 8.10.7** | Ada bug penyuntingan baris di GHCi |
+
 
 ## Reference
 

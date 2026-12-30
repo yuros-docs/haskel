@@ -1,5 +1,5 @@
 ---
-date: 2026-12-28 11:49:43 +0700
+date: 2026-12-28T11:49:43 +0700
 title: Cabal Homepage And Quick Links
 group: haskel
 sorts: 5

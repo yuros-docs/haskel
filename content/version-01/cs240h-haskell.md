@@ -1,7 +1,7 @@
 ---
-date: 2026-12-28 
+date: 2026-12-28T09:00:00+07:00
 title: Stanford's CS240h
-group: Haskell
+group: haskell
 sorts: 5
 terms: programing
 owner: Elliya Ayu Pratiwi
@@ -10,7 +10,7 @@ description: Kuliah sistem fungsional dengan Haskell di Stanford
 
 ## General
 
-Mata kuliah Functional Systems in Haskell (Musim Semi 2014) oleh David Mazières dan Bryan O'Sullivan. Mengajarkan Haskell dari sudut pandang pemrograman sistem.
+Mata kuliah Functional Systems in Haskell (Musim Semi 2014) oleh **David Mazières** dan **Bryan O'Sullivan**. Mengajarkan Haskell dari sudut pandang **pemrograman sistem**.
 
 ## Attribute
 
@@ -93,18 +93,17 @@ Binding di Haskell tidak dapat diubah (**immutable**), yang mengurangi kesalahan
 
 Mencakup dasar Haskell, pengujian dengan **QuickCheck**, exception, **konkurensi**, phantom type, dan **desain API**.
 
-## Specifications
+## Spesifications
 
 Kuliah tahun 2014 menyarankan Haskell Platform; sekarang pemasangan umumnya memakai **GHCup**.
 
-## Compatibility
+## Compability
 
 | Teknologi | Keterangan |
 |---|---|
 | **Haskell Platform** | Disarankan pada 2014 |
 | **QuickCheck** | Materi pengujian |
 | **Real World Haskell** | Bacaan latar yang disarankan |
-
 
 ## Reference
 

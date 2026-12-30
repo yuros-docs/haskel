@@ -1,5 +1,5 @@
 ---
-date: 2026-12-28 10:34:10 +0700
+date: 2026-12-28T10:34:10 +0700
 title: Learning Haskell Resources on the Haskell Wiki
 group: haskel
 sorts: 3

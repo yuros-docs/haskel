@@ -1,9 +1,9 @@
 ---
 date: 2026-12-29 12:44:59 +0700
 title: Stack User Guide
-group: Manuals & Tools
+group: haskel
 sorts: 8
-terms: haskell
+terms: programing
 owner: Muhammad Rizki Guntara
 description: Panduan penggunaan Stack untuk mengelola build yang dapat direproduksi menggunakan snapshot Stackage dan konfigurasi stack.yaml.
 ---

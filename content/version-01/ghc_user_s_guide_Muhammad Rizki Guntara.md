@@ -1,5 +1,5 @@
 ---
-date: 2026-12-28 11:20:07 +0700
+date: 2026-12-28T11:20:07 +0700
 title: GHC User's Guide
 group: haskel
 sorts: 4

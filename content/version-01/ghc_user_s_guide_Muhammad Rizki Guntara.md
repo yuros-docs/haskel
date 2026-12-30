@@ -1,9 +1,9 @@
 ---
 date: 2026-12-28 11:20:07 +0700
 title: GHC User's Guide
-group: Manuals & Tools
+group: haskel
 sorts: 4
-terms: haskell
+terms: programing
 owner: Muhammad Rizki Guntara
 description: Dokumentasi resmi Glasgow Haskell Compiler (GHC) yang membahas penggunaan kompiler, GHCi, flag optimasi, dan ekstensi bahasa.
 ---

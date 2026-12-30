@@ -1,5 +1,5 @@
 ---
-date: 2026-12-28 10:12:36 +0700
+date: 2026-12-28T10:12:36 +0700
 title: Albert Y.C. Lai's Haskell Notes and Examples
 group: haskel
 sorts: 2

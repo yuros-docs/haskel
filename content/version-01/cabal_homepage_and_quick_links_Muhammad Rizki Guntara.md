@@ -1,9 +1,9 @@
 ---
 date: 2026-12-28 11:49:43 +0700
 title: Cabal Homepage And Quick Links
-group: Manuals & Tools
+group: haskel
 sorts: 5
-terms: haskell
+terms: programing
 owner: Muhammad Rizki Guntara
 description: Halaman utama proyek Cabal yang berisi gambaran singkat sistem build Haskell beserta tautan cepat ke dokumentasi, Hackage, dan instalasi.
 ---

@@ -1,9 +1,9 @@
 ---
 date: 2026-12-28 10:34:10 +0700
 title: Learning Haskell Resources on the Haskell Wiki
-group: Online Resources
+group: haskel
 sorts: 3
-terms: haskell
+terms: programing
 owner: Muhammad Rizki Guntara
 description: Halaman kurasi sumber belajar Haskell di HaskellWiki yang mengelompokkan buku, kursus, latihan, dan tutorial online.
 ---

@@ -1,5 +1,5 @@
 ---
-date: 2026-12-29 12:44:59 +0700
+date: 2026-12-29T12:44:59 +0700
 title: Stack User Guide
 group: haskel
 sorts: 8

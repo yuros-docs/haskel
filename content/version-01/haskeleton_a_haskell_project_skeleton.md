@@ -10,11 +10,11 @@ description: Contoh templat kerangka proyek Haskell yang rapi dan terstruktur un
 
 ## General
 
-*Haskeleton: A Haskell Project Skeleton* adalah proyek contoh dan panduan struktur direktori yang dirancang untuk menunjukkan bagaimana sebuah paket Haskell semestinya disusun agar rapi, mudah dikembangkan, dan mengikuti konvensi komunitas. dibandingkan menaruh semua kode dalam satu file besar, Haskeleton membagi ke beberapa folder terpisah sehingga pengujian dan pemeliharaan menjadi jauh lebih mudah.
+*Haskeleton: A Haskell Project Skeleton* adalah proyek contoh dan panduan struktur direktori yang dirancang untuk menunjukkan bagaimana sebuah paket Haskell semestinya disusun agar rapi, mudah dikembangkan, dan mengikuti konvensi komunitas. Dibandingkan menaruh semua kode dalam satu file besar, Haskeleton membagi ke beberapa folder terpisah sehingga pengujian dan pemeliharaan menjadi jauh lebih mudah.
 
 Di dalam struktur dasarnya, kode logika utama diletakkan di direktori `library/` agar dapat diimpor ulang, sementara titik masuk aplikasi berada di `executable/Main.hs` yang isinya dibuat seminimal mungkin. Selain itu, tersedia folder khusus `test-suite/` untuk pengujian otomatis dan `benchmark/` untuk mengukur performa fungsi secara terukur, dilengkapi file metadata seperti `README.md`, `CHANGELOG.md`, dan konfigurasi paket.
 
-Struktur ini cocok dijadikan referensi ketika pengguna baru naik level dari latihan satu file di GHCi ke proyek Haskell utuh. Dengan memisahkan logika murni dari `executable`, fungsi yang tulis jadi jauh lebih gampang diuji secara terpisah tanpa harus menjalankan ulang keseluruhan aplikasi lewat terminal.
+Struktur ini cocok dijadikan referensi ketika pengguna baru naik level dari latihan satu file di GHCi ke proyek Haskell utuh. Dengan memisahkan logika murni dari `executable`, fungsi yang ditulis jadi jauh lebih gampang diuji secara terpisah tanpa harus menjalankan ulang keseluruhan aplikasi lewat terminal.
 
 ## Attribute
 
@@ -124,4 +124,4 @@ Saat menyalin kerangka proyek dari repositori publik, periksa kembali isi file k
 
 ## Reference
 
-- https://www.haskell.org/documentation/
+- Haskell. Haskeleton: a Haskell project skeleton. (https://taylor.fausak.me/2014/03/04/haskeleton-a-haskell-project-skeleton/)

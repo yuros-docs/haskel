@@ -1,9 +1,9 @@
 ---
 date: 2026-12-28 10:12:36 +0700
 title: Albert Y.C. Lai's Haskell Notes and Examples
-group: Online Resources
+group: haskel
 sorts: 2
-terms: haskell
+terms: programing
 owner: Muhammad Rizki Guntara
 description: Kumpulan catatan dan contoh kode Haskell karya Albert Y.C. Lai yang lugas dan langsung ke inti masalah.
 ---

@@ -1,7 +1,7 @@
 ---
-date: 2026-12-28 
+date: 2026-12-28T09:00:00+07:00
 title: Hendrix's CSCI 360
-group: Haskell
+group: haskell
 sorts: 6
 terms: programing
 owner: Elliya Ayu Pratiwi
@@ -10,7 +10,7 @@ description: Kuliah bahasa pemrograman dengan Haskell
 
 ## General
 
-Mata kuliah Programming Languages oleh Brent Yorgey: perancangan dan implementasi bahasa pemrograman dengan Haskell. Keterangan ini merujuk halaman mata kuliah versi terbaru yang ditemukan.
+Mata kuliah **Programming Languages** oleh **Brent Yorgey**: perancangan dan implementasi bahasa pemrograman dengan Haskell. Keterangan ini merujuk halaman mata kuliah versi terbaru yang ditemukan.
 
 ## Attribute
 
@@ -52,7 +52,7 @@ main :: IO ()
 main = print (interp (Bin Times (Bin Plus (Lit 2) (Lit 3)) (Lit 4)))
 ```
 
-## Code snippet 2: Token sederhana
+### Code snippet 2: Token sederhana
 
 ```haskell
 data Token = Num Int | Plus deriving Show
@@ -117,20 +117,21 @@ Interpreter yang menerima masukan bebas harus **membatasi operasi** yang boleh d
 
 **Parsing**, pemeriksaan tipe, **interpreter**, abstraksi, komposisionalitas, dan **embedded domain-specific language**.
 
-## Specifications
+## Spesifications
 
 Memakai Haskell dengan perkakas seperti **GHCup**.
 
-## Compatibility
+## Compability
 
 | Teknologi | Keterangan |
 |---|---|
 | **Haskell** | Bahasa implementasi |
 | **GHCup** | Pemasang perkakas Haskell |
 
+Contoh kode kutipan di dokumen ini dijalankan dengan GHC 9.4.7.
 
 ## Reference
 
 - haskell.org. (n.d.). *Documentation*. https://www.haskell.org/documentation/
 - Yorgey, B. (n.d.). *CSCI 360: Programming languages* [Course website]. Hendrix College. https://hendrix-cs.github.io/csci360/projects/arith/ArithCompiler.html
-- Marlow, S. (Ed.). (2010). *Haskell 2010 language report*. https://haskell.org/onlinereport/haskell2010
+- Marlow, S. (Ed.). (2010). *Haskell 2010 language report*. https://haskell.org/onlinereport/haskell2010/

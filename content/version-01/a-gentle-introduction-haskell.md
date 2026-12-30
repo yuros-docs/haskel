@@ -1,7 +1,7 @@
 ---
-date: 2026-12-28 
+date: 2026-12-28T09:00:00+07:00
 title: A Gentle Introduction to Haskell
-group: Haskell
+group: haskell
 sorts: 10
 terms: programing
 owner: Elliya Ayu Pratiwi
@@ -10,7 +10,7 @@ description: Tutorial klasik pengantar Haskell 98
 
 ## General
 
-Tutorial karya Paul Hudak, John Peterson, dan Joseph Fasel untuk Haskell 98, direvisi Juni 2000.
+Tutorial karya **Paul Hudak**, **John Peterson**, dan **Joseph Fasel** untuk **Haskell 98**, direvisi Juni 2000.
 
 ## Attribute
 
@@ -92,18 +92,17 @@ Sebagian isi sudah lama; **periksa dokumentasi terbaru** sebelum memakainya pada
 
 **Nilai dan tipe**, fungsi, pencocokan pola, **kelas tipe**, IO, **monad**, bilangan, modul, dan array.
 
-## Specifications
+## Spesifications
 
 Ditulis untuk **Haskell 98**; kode asli diuji pada **Hugs 98**.
 
-## Compatibility
+## Compability
 
 | Teknologi | Keterangan |
 |---|---|
 | **Haskell 98** | Versi bahasa yang dibahas |
 | **Hugs 98** | Lingkungan pengujian kode asli |
 | **PDF, PostScript, DVI, HTML** | Format unduhan |
-
 
 ## Reference
 
